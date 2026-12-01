@@ -1,0 +1,6 @@
+{
+  "name": "NexoBot — Plataforma Modular de Chatbots",
+  "description": "Sistema centralizado multi-proyecto de chatbots con motor lógico determinista, RAG, proveedores de IA desacoplados, widget Vanilla JS y dashboard administrativo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

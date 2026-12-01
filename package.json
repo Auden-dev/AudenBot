@@ -1,0 +1,12 @@
+{
+  "name": "nexobot-php",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "php -S 0.0.0.0:3000 -t public public/router.php #",
+    "start": "php -S 0.0.0.0:3000 -t public public/router.php",
+    "build": "echo 'PHP 8.3 nativo sin compilacion'",
+    "lint": "find api app config routes database tests public -name '*.php' -print0 | xargs -0 -n1 php -l",
+    "test": "php tests/run.php"
+  }
+}
